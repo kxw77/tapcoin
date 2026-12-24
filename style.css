@@ -1,0 +1,78 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(160deg, #06152e, #102e63);
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+}
+
+.game {
+    padding: 30px 15px;
+}
+
+h1 {
+    font-size: 36px;
+    color: #43b5ff;
+    letter-spacing: 4px;
+}
+
+.subtitle {
+    color: #a9c9ed;
+}
+
+.balance {
+    margin: 35px 0;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.balance small {
+    display: block;
+    font-size: 13px;
+    color: #62c5ff;
+}
+
+.coin {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 8px solid #55c5ff;
+    background: radial-gradient(circle, #258cff, #0645a5);
+    box-shadow: 0 0 35px #168fff;
+    color: white;
+    font-size: 65px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.coin:active {
+    transform: scale(0.94);
+}
+
+.stats {
+    margin: 30px 0;
+    color: #b9dfff;
+    font-size: 18px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    gap: 8px;
+    margin-top: 40px;
+}
+
+nav button {
+    background: #174b88;
+    color: white;
+    border: 1px solid #398bd0;
+    border-radius: 12px;
+    padding: 12px 8px;
+}
